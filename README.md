@@ -35,4 +35,11 @@ Evaluating class unlearning balances two goals: driving **forget-class accuracy*
 ```text
 ├── README.md
 ├── report.pdf              # Full project report          
-├── notebook.ipynb/         # Notebook containing code and results
+├── requirements.txt
+└── src/
+    ├── config.py             # Seed, device, model name, hyperparameters
+    ├── data.py               # AGNewsDataset, load_ag_news_data, forget/retain & few-shot splits
+    ├── unlearning.py         # Gradient ascent, GA+KL, random reinit, label randomization, few-shot relearning
+    ├── evaluate.py           # Overall/per-class evaluation + membership inference attack
+    ├── visualize.py          # Plotting helpers (class bars, few-shot ablation, confusion matrices, MIA)
+    └── run_experiments.py    # End-to-end experiment pipeline & summary printout
